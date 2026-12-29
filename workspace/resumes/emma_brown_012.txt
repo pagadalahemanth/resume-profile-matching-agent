@@ -1,0 +1,17 @@
+Emma Brown
+Java Backend Developer
+Email: emma_brown_012@example.com
+
+PROFILE
+Java Backend Developer with 5 years of experience.
+
+TECHNICAL SKILLS
+- Docker, Maven, PostgreSQL, Kafka, Oracle
+
+EXPERIENCE
+Java Backend Developer | Harbor Apps | 2021-2026
+- Built and scaled systems using Docker, Maven, and PostgreSQL.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

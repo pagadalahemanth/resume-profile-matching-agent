@@ -1,0 +1,17 @@
+Samuel Lopez
+QA Automation Engineer
+Email: samuel_lopez_057@example.com
+
+PROFILE
+QA Automation Engineer with 9 years of experience.
+
+TECHNICAL SKILLS
+- Python, Jira, Playwright, API Testing, Selenium
+
+EXPERIENCE
+QA Automation Engineer | Orion Data | 2017-2026
+- Built and scaled systems using Python, Jira, and Playwright.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

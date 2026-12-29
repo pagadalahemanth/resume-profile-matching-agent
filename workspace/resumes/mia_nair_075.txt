@@ -1,0 +1,17 @@
+Mia Nair
+Python Backend Engineer
+Email: mia_nair_075@example.com
+
+PROFILE
+Python Backend Engineer with 4 years of experience.
+
+TECHNICAL SKILLS
+- Django, FastAPI, Python, PostgreSQL, Redis
+
+EXPERIENCE
+Python Backend Engineer | BlueWave Tech | 2022-2026
+- Built and scaled systems using Django, FastAPI, and Python.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

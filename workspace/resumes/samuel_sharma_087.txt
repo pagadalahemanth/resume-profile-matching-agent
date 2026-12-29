@@ -1,0 +1,17 @@
+Samuel Sharma
+DevOps / SRE
+Email: samuel_sharma_087@example.com
+
+PROFILE
+DevOps / SRE with 7 years of experience.
+
+TECHNICAL SKILLS
+- GitHub Actions, Docker, Terraform, AWS, Linux
+
+EXPERIENCE
+DevOps / SRE | Orion Data | 2019-2026
+- Built and scaled systems using GitHub Actions, Docker, and Terraform.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

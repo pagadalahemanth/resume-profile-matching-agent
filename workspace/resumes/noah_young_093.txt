@@ -1,0 +1,17 @@
+Noah Young
+Data Engineer
+Email: noah_young_093@example.com
+
+PROFILE
+Data Engineer with 1 years of experience.
+
+TECHNICAL SKILLS
+- Python, SQL, Airflow, AWS, dbt
+
+EXPERIENCE
+Data Engineer | Nimbus Systems | 2025-2026
+- Built and scaled systems using Python, SQL, and Airflow.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

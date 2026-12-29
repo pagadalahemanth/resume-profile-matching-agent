@@ -1,0 +1,17 @@
+Noah Park
+DevOps / SRE
+Email: noah_park_063@example.com
+
+PROFILE
+DevOps / SRE with 9 years of experience.
+
+TECHNICAL SKILLS
+- AWS, GitHub Actions, Kubernetes, Terraform, Docker
+
+EXPERIENCE
+DevOps / SRE | Nimbus Systems | 2017-2026
+- Built and scaled systems using AWS, GitHub Actions, and Kubernetes.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

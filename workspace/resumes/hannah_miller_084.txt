@@ -1,0 +1,17 @@
+Hannah Miller
+Java Backend Developer
+Email: hannah_miller_084@example.com
+
+PROFILE
+Java Backend Developer with 7 years of experience.
+
+TECHNICAL SKILLS
+- Java, Maven, Kafka, PostgreSQL, Oracle
+
+EXPERIENCE
+Java Backend Developer | Summit Digital | 2019-2026
+- Built and scaled systems using Java, Maven, and Kafka.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

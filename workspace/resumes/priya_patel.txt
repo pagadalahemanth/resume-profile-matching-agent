@@ -1,0 +1,20 @@
+Priya Patel
+Staff Full-Stack Engineer
+Email: priya.patel@example.com
+
+PROFILE
+Full-Stack Engineer with 7 years of experience across React, TypeScript, Python, FastAPI, Docker, and AWS.
+
+TECHNICAL SKILLS
+- React, TypeScript, Next.js, Node.js, Python, FastAPI
+- PostgreSQL, Redis, Docker, Kubernetes, AWS, Terraform
+
+EXPERIENCE
+Lead Engineer | Apex FinTech | 2021-2026
+- Led end-to-end delivery of React + TypeScript portals backed by Python FastAPI microservices on AWS EKS.
+Software Engineer | Nova Tech | 2019-2021
+- Built CI/CD pipelines with Docker and automated API testing.
+
+EDUCATION
+M.S. Software Engineering | Western Tech | 2019
+DEMO RESUME - FICTIONAL SAMPLE DATA.

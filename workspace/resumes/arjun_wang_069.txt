@@ -1,0 +1,17 @@
+Arjun Wang
+Data Engineer
+Email: arjun_wang_069@example.com
+
+PROFILE
+Data Engineer with 7 years of experience.
+
+TECHNICAL SKILLS
+- Snowflake, Python, dbt, AWS, Spark
+
+EXPERIENCE
+Data Engineer | Velocity Software | 2019-2026
+- Built and scaled systems using Snowflake, Python, and dbt.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

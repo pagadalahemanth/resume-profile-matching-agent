@@ -1,0 +1,17 @@
+Kabir Gupta
+QA Automation Engineer
+Email: kabir_gupta_081@example.com
+
+PROFILE
+QA Automation Engineer with 2 years of experience.
+
+TECHNICAL SKILLS
+- CI/CD, Java, Python, Jira, Playwright
+
+EXPERIENCE
+QA Automation Engineer | Pulse Networks | 2024-2026
+- Built and scaled systems using CI/CD, Java, and Python.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

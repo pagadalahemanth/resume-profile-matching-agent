@@ -1,0 +1,17 @@
+Chloe Gupta
+Mobile Developer
+Email: chloe_gupta_048@example.com
+
+PROFILE
+Mobile Developer with 9 years of experience.
+
+TECHNICAL SKILLS
+- Git, Flutter, REST APIs, Dart, Firebase
+
+EXPERIENCE
+Mobile Developer | ClearPath Labs | 2017-2026
+- Built and scaled systems using Git, Flutter, and REST APIs.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

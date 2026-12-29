@@ -1,0 +1,17 @@
+Lucas Wang
+Java Backend Developer
+Email: lucas_wang_036@example.com
+
+PROFILE
+Java Backend Developer with 9 years of experience.
+
+TECHNICAL SKILLS
+- Docker, Maven, Spring Boot, Kafka, PostgreSQL
+
+EXPERIENCE
+Java Backend Developer | Vanguard Cloud | 2017-2026
+- Built and scaled systems using Docker, Maven, and Spring Boot.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

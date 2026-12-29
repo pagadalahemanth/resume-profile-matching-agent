@@ -1,0 +1,17 @@
+Arjun Nair
+QA Automation Engineer
+Email: arjun_nair_009@example.com
+
+PROFILE
+QA Automation Engineer with 4 years of experience.
+
+TECHNICAL SKILLS
+- Jira, Python, Selenium, CI/CD, Playwright
+
+EXPERIENCE
+QA Automation Engineer | Velocity Software | 2022-2026
+- Built and scaled systems using Jira, Python, and Selenium.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

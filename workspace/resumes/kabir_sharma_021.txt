@@ -1,0 +1,17 @@
+Kabir Sharma
+Data Engineer
+Email: kabir_sharma_021@example.com
+
+PROFILE
+Data Engineer with 8 years of experience.
+
+TECHNICAL SKILLS
+- Airflow, dbt, AWS, SQL, Snowflake
+
+EXPERIENCE
+Data Engineer | Pulse Networks | 2018-2026
+- Built and scaled systems using Airflow, dbt, and AWS.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

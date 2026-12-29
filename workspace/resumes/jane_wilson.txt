@@ -1,0 +1,20 @@
+Jane Wilson
+Frontend Developer
+Email: jane.wilson@example.com
+
+PROFILE
+Frontend Developer with 3 years of experience creating responsive UI interfaces in React and CSS.
+
+TECHNICAL SKILLS
+- React, JavaScript, HTML5, CSS3, Sass, Bootstrap
+- Git, Figma, basic REST API integration
+
+EXPERIENCE
+Frontend Developer | PixelCraft Digital | 2023-2026
+- Built marketing pages and internal admin dashboards using React and JavaScript.
+- Collaborated with UX designers to turn Figma wireframes into responsive views.
+- Note: No production TypeScript, Next.js, Docker, or AWS experience yet.
+
+EDUCATION
+B.A. Web Design | Metro College | 2023
+DEMO RESUME - FICTIONAL SAMPLE DATA.

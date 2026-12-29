@@ -1,0 +1,5 @@
+Senior Frontend Engineer (React + TypeScript)
+We are hiring a Senior Frontend Engineer with 3+ years of experience.
+Must-Have Skills: React, TypeScript, REST APIs, and minimum 3 years of frontend experience.
+Nice-to-Have Skills: Next.js, Docker, AWS, Jest.
+Responsibilities: Build responsive customer dashboards, mentor junior engineers, and optimize bundle performance.

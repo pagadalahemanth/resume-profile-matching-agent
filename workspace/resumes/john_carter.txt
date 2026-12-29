@@ -1,0 +1,22 @@
+John Carter
+Senior Frontend Engineer
+Email: john.carter@example.com
+
+PROFILE
+Senior Frontend Engineer with 6 years of experience building scalable React and TypeScript web applications.
+
+TECHNICAL SKILLS
+- React, TypeScript, JavaScript, Next.js, Redux, Tailwind CSS
+- GraphQL, REST APIs, Jest, Cypress, Docker, AWS (S3, CloudFront)
+
+EXPERIENCE
+Senior Frontend Engineer | Horizon Cloud Apps | 2022-2026
+- Architected multi-tenant React + TypeScript dashboards serving 120k daily active users.
+- Reduced bundle load time by 42% using Next.js code splitting and memoization.
+- Mentored 4 junior developers and maintained 90% Jest test coverage.
+Frontend Developer | BrightPath Systems | 2020-2022
+- Built reusable React component library and integrated REST APIs.
+
+EDUCATION
+B.S. Computer Science | Pacific State University | 2020
+DEMO RESUME - FICTIONAL SAMPLE DATA.

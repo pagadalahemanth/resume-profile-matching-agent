@@ -1,0 +1,17 @@
+Kabir Miller
+Python Backend Engineer
+Email: kabir_miller_051@example.com
+
+PROFILE
+Python Backend Engineer with 5 years of experience.
+
+TECHNICAL SKILLS
+- PostgreSQL, Docker, Redis, pytest, Python
+
+EXPERIENCE
+Python Backend Engineer | Pulse Networks | 2021-2026
+- Built and scaled systems using PostgreSQL, Docker, and Redis.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

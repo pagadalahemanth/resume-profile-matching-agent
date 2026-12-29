@@ -1,0 +1,18 @@
+Marcus Lee
+Frontend Engineer
+Email: marcus.lee@example.com
+
+PROFILE
+Frontend Engineer with 2 years of experience using React, JavaScript, and basic TypeScript.
+
+TECHNICAL SKILLS
+- React, JavaScript, TypeScript, Tailwind CSS, Git
+
+EXPERIENCE
+Junior Frontend Developer | Civic Apps | 2024-2026
+- Implemented React forms and dashboard charts for state portals.
+- Learning Next.js and Docker in side projects.
+
+EDUCATION
+B.S. Information Systems | Bay University | 2024
+DEMO RESUME - FICTIONAL SAMPLE DATA.

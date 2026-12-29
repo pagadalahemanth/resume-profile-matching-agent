@@ -1,0 +1,17 @@
+Mia Brown
+Data Engineer
+Email: mia_brown_045@example.com
+
+PROFILE
+Data Engineer with 6 years of experience.
+
+TECHNICAL SKILLS
+- AWS, Python, SQL, Snowflake, dbt
+
+EXPERIENCE
+Data Engineer | BlueWave Tech | 2020-2026
+- Built and scaled systems using AWS, Python, and SQL.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

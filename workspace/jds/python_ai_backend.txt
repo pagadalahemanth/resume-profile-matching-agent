@@ -1,0 +1,5 @@
+Senior Python Backend / AI Engineer
+Looking for a backend engineer with 4+ years of production Python experience.
+Must-Have Skills: Python, FastAPI, PostgreSQL, Docker.
+Nice-to-Have Skills: AWS, Kubernetes, LangGraph, FAISS.
+Responsibilities: Architect microservices and RAG-backed APIs.

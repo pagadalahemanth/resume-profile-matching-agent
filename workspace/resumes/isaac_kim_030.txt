@@ -1,0 +1,17 @@
+Isaac Kim
+Data Scientist
+Email: isaac_kim_030@example.com
+
+PROFILE
+Data Scientist with 2 years of experience.
+
+TECHNICAL SKILLS
+- Statistics, MLflow, scikit-learn, pandas, Python
+
+EXPERIENCE
+Data Scientist | Evergreen Analytics | 2024-2026
+- Built and scaled systems using Statistics, MLflow, and scikit-learn.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

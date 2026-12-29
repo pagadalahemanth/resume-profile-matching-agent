@@ -1,0 +1,17 @@
+Hannah Sharma
+Data Scientist
+Email: hannah_sharma_054@example.com
+
+PROFILE
+Data Scientist with 9 years of experience.
+
+TECHNICAL SKILLS
+- pandas, Python, SQL, MLflow, PyTorch
+
+EXPERIENCE
+Data Scientist | Summit Digital | 2017-2026
+- Built and scaled systems using pandas, Python, and SQL.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

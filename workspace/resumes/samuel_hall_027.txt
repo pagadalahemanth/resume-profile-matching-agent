@@ -1,0 +1,17 @@
+Samuel Hall
+Python Backend Engineer
+Email: samuel_hall_027@example.com
+
+PROFILE
+Python Backend Engineer with 1 years of experience.
+
+TECHNICAL SKILLS
+- Docker, pytest, Python, Django, PostgreSQL
+
+EXPERIENCE
+Python Backend Engineer | Orion Data | 2025-2026
+- Built and scaled systems using Docker, pytest, and Python.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

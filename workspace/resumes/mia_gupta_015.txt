@@ -1,0 +1,17 @@
+Mia Gupta
+DevOps / SRE
+Email: mia_gupta_015@example.com
+
+PROFILE
+DevOps / SRE with 8 years of experience.
+
+TECHNICAL SKILLS
+- GitHub Actions, AWS, Terraform, Prometheus, Linux
+
+EXPERIENCE
+DevOps / SRE | BlueWave Tech | 2018-2026
+- Built and scaled systems using GitHub Actions, AWS, and Terraform.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

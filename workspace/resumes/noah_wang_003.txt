@@ -1,0 +1,17 @@
+Noah Wang
+Python Backend Engineer
+Email: noah_wang_003@example.com
+
+PROFILE
+Python Backend Engineer with 2 years of experience.
+
+TECHNICAL SKILLS
+- Python, Docker, Django, FastAPI, pytest
+
+EXPERIENCE
+Python Backend Engineer | Nimbus Systems | 2024-2026
+- Built and scaled systems using Python, Docker, and Django.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

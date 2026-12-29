@@ -1,0 +1,17 @@
+Noah Walker
+QA Automation Engineer
+Email: noah_walker_033@example.com
+
+PROFILE
+QA Automation Engineer with 4 years of experience.
+
+TECHNICAL SKILLS
+- Selenium, Playwright, CI/CD, Jira, Java
+
+EXPERIENCE
+QA Automation Engineer | Nimbus Systems | 2022-2026
+- Built and scaled systems using Selenium, Playwright, and CI/CD.
+
+EDUCATION
+B.S. Computer Science | State University
+DEMO RESUME - FICTIONAL SAMPLE DATA.

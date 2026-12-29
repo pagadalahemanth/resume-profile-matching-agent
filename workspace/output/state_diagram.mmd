@@ -1,0 +1,28 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	parse_jd(parse_jd)
+	extract_requirements(extract_requirements)
+	search_resumes(search_resumes)
+	rank_candidates(rank_candidates)
+	generate_report(generate_report)
+	human_feedback_loop(human_feedback_loop<hr/><small><em>__interrupt = before</em></small>)
+	answer_followup(answer_followup)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> parse_jd;
+	answer_followup --> human_feedback_loop;
+	extract_requirements --> search_resumes;
+	generate_report --> human_feedback_loop;
+	human_feedback_loop -.-> __end__;
+	human_feedback_loop -.-> answer_followup;
+	human_feedback_loop -.-> extract_requirements;
+	parse_jd --> extract_requirements;
+	rank_candidates --> generate_report;
+	search_resumes --> rank_candidates;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

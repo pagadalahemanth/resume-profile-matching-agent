@@ -1,0 +1,18 @@
+Elena Rostova
+Senior Python & AI Backend Engineer
+Email: elena.rostova@example.com
+
+PROFILE
+Senior Backend Engineer with 6 years of experience in Python, FastAPI, LangGraph, RAG, Docker, and AWS.
+
+TECHNICAL SKILLS
+- Python, FastAPI, Django, PostgreSQL, Redis, FAISS
+- LangChain, LangGraph, Docker, Kubernetes, AWS, pytest
+
+EXPERIENCE
+Senior Backend Engineer | VectorLabs AI | 2021-2026
+- Built high-throughput Python FastAPI APIs and hybrid RAG pipelines handling 5M documents.
+
+EDUCATION
+M.Sc. Computer Science | Summit Institute | 2020
+DEMO RESUME - FICTIONAL SAMPLE DATA.
