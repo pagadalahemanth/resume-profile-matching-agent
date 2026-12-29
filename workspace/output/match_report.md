@@ -1,77 +1,79 @@
-# Candidate Screening & Match Report — Staff Software Engineer
-**Summary:** Seeking a Staff Software Engineer with 10+ years of experience to architect and deploy production-grade AI features and LLM services in a SaaS environment.
-- **Must-Have:** Python, AWS, SaaS Architecture, Production ML, LLM Frameworks, Systematic Evals, Data Manipulation
-- **Nice-to-Have:** Full-Stack Experience, Backend Development, DevOps Practices
-- **Minimum Experience:** 10+ years
+# Candidate Screening & Match Report — Full Stack Developer
+**Summary:** Seeking Full Stack Developer with 2+ years experience in frontend/backend development, database management, and REST API integration.
+- **Must-Have:** HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB or MySQL, REST APIs, Responsive Web Design, Git & GitHub, Debugging & Problem-Solving
+- **Nice-to-Have:** None
+- **Minimum Experience:** 2+ years
 
 ## Final Shortlist Summary (Top 10 Screened from 100 Resumes)
 | Rank | Candidate | Exp (yrs) | Score | Decision | Matched Must-Haves | Missing Must-Haves |
 |---|---|---|---|---|---|---|
-| #1 | Priya Patel (`priya_patel`) | 7 | 65/100 | **BORDERLINE** | Python, AWS | SaaS Architecture, Production ML, LLM Frameworks, Systematic Evals, Data Manipulation |
-| #2 | Grace Lewis (`grace_lewis_079`) | 9 | 58/100 | **BORDERLINE** | AWS | Python, SaaS Architecture, Production ML, LLM Frameworks, Systematic Evals, Data Manipulation |
-| #3 | Mia Gupta (`mia_gupta_015`) | 8 | 50/100 | **NO_HIRE** | AWS | Python, SaaS Architecture, Production ML, LLM Frameworks, Systematic Evals, Data Manipulation |
-| #4 | Ethan Davis (`ethan_davis_005`) | 7 | 50/100 | **BORDERLINE** | Python, AWS, Data Manipulation | SaaS Architecture, Production ML, LLM Frameworks, Systematic Evals |
-| #5 | Aarav Miller (`aarav_miller_031`) | 6 | 45/100 | **NO_HIRE** | AWS | Python, SaaS Architecture, Production ML, LLM Frameworks, Systematic Evals, Data Manipulation |
-| #6 | Mason Hall (`mason_hall_007`) | 9 | 45/100 | **NO_HIRE** | AWS | Python, SaaS Architecture, Production ML, LLM Frameworks, Systematic Evals, Data Manipulation |
-| #7 | Noah Park (`noah_park_063`) | 9 | 40/100 | **NO_HIRE** | AWS | Python, SaaS Architecture, Production ML, LLM Frameworks, Systematic Evals, Data Manipulation |
-| #8 | Samuel Sharma (`samuel_sharma_087`) | 7 | 35/100 | **NO_HIRE** | AWS | Python, SaaS Architecture, Production ML, LLM Frameworks, Systematic Evals, Data Manipulation |
-| #9 | Grace Taylor (`grace_taylor_019`) | 1 | 20/100 | **NO_HIRE** | Python | AWS, SaaS Architecture, Production ML, LLM Frameworks, Systematic Evals, Data Manipulation |
-| #10 | Sophia Davis (`sophia_davis_071`) | 3 | 20/100 | **NO_HIRE** | AWS | Python, SaaS Architecture, Production ML, LLM Frameworks, Systematic Evals, Data Manipulation |
+| #1 | John Carter (`john_carter`) | 6 | 85/100 | **HIRE** | HTML, CSS, JavaScript, React.js, REST APIs, Responsive Web Design, Git & GitHub, Debugging & Problem-Solving | Node.js, Express.js, MongoDB or MySQL |
+| #2 | Priya Patel (`priya_patel`) | 7 | 85/100 | **HIRE** | HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB or MySQL, REST APIs, Responsive Web Design, Git & GitHub, Debugging & Problem-Solving | None |
+| #3 | Jane Wilson (`jane_wilson`) | 3 | 65/100 | **BORDERLINE** | HTML, CSS, JavaScript, React.js, REST APIs, Responsive Web Design, Git & GitHub | Node.js, Express.js, MongoDB or MySQL, Debugging & Problem-Solving |
+| #4 | Marcus Lee (`marcus_lee`) | 2 | 50/100 | **NO_HIRE** | HTML, CSS, JavaScript, React.js, Git & GitHub | Node.js, Express.js, MongoDB or MySQL, REST APIs, Responsive Web Design, Debugging & Problem-Solving |
+| #5 | David Singh (`david_singh_088`) | 9 | 45/100 | **NO_HIRE** | REST APIs, Git & GitHub | HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB or MySQL, Responsive Web Design, Debugging & Problem-Solving |
+| #6 | Logan Patel (`logan_patel_008`) | 3 | 45/100 | **NO_HIRE** | REST APIs | HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB or MySQL, Responsive Web Design, Git & GitHub, Debugging & Problem-Solving |
+| #7 | Rachel Wang (`rachel_wang_056`) | 4 | 40/100 | **NO_HIRE** | REST APIs, Git & GitHub | HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB or MySQL, Responsive Web Design, Debugging & Problem-Solving |
+| #8 | Chloe Gupta (`chloe_gupta_048`) | 9 | 40/100 | **NO_HIRE** | REST APIs, Git & GitHub | HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB or MySQL, Responsive Web Design, Debugging & Problem-Solving |
+| #9 | Neha Chen (`neha_chen_016`) | 4 | 35/100 | **NO_HIRE** | REST APIs, Git & GitHub | HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB or MySQL, Responsive Web Design, Debugging & Problem-Solving |
+| #10 | Oliver Miller (`oliver_miller_064`) | 2 | 30/100 | **NO_HIRE** | REST APIs | HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB or MySQL, Responsive Web Design, Git & GitHub, Debugging & Problem-Solving |
 
 ## Detailed Candidate Explainability & Recommendations
-### #1 Priya Patel — BORDERLINE (65/100)
-- **Strengths:** Strong full-stack and backend development experience with Python and AWS; Experience with Docker, Kubernetes, and Terraform
-- **Gaps:** Missing critical skills in SaaS Architecture, Production ML, LLM Frameworks, Systematic Evals, and Data Manipulation; 3 years short of required 10 years of experience
-- **Reasoning:** Priya has solid Python and AWS experience but lacks critical skills in SaaS Architecture, ML/LLM technologies, and systematic evaluations. She is also significantly short of the required experience, making her a borderline candidate.
-- **Improvement Suggestions (Borderline Guidance):** Gain experience in SaaS Architecture and Production ML; Learn LLM Frameworks and systematic evaluation techniques; Upskill in data manipulation tools and practices
+### #1 John Carter — HIRE (85/100)
+- **Strengths:** Extensive experience with React and TypeScript; Strong frontend architecture and optimization skills; Proficient in REST APIs and testing frameworks; Mentorship and leadership experience
+- **Gaps:** Lacks backend experience with Node.js and Express.js; No experience with MongoDB or MySQL
+- **Reasoning:** John is a highly skilled frontend engineer with extensive experience and leadership qualities. While he lacks backend and database experience, his overall skill set and potential make him a strong hire. Upskilling in backend technologies would make him an ideal full stack developer.
+- **Improvement Suggestions (Borderline Guidance):** Gain hands-on experience with Node.js and Express.js for backend development; Learn MongoDB or MySQL for database management
 
-### #2 Grace Lewis — BORDERLINE (58/100)
-- **Strengths:** Strong DevOps and SRE experience with AWS and Kubernetes
-- **Gaps:** Missing critical skills in Python, SaaS Architecture, Production ML, LLM Frameworks, Systematic Evals, and Data Manipulation; 1 year short of required 10 years of experience
-- **Reasoning:** Grace has strong DevOps and AWS experience but lacks critical skills in Python, SaaS Architecture, and ML/LLM technologies. She is also 1 year short of the required experience, making her a borderline candidate.
-- **Improvement Suggestions (Borderline Guidance):** Upskill in Python and SaaS Architecture; Gain hands-on experience with Production ML and LLM Frameworks; Learn systematic evaluation techniques and data manipulation tools
+### #2 Priya Patel — HIRE (85/100)
+- **Strengths:** Extensive full-stack experience with React, Node.js, and Python; Strong database and cloud skills with PostgreSQL, Redis, and AWS; Leadership experience in end-to-end delivery
+- **Gaps:** No specific gaps identified
+- **Reasoning:** Priya meets all must-have requirements with strong full-stack experience, leadership skills, and a solid technical background in relevant technologies.
 
-### #3 Mia Gupta — NO_HIRE (50/100)
-- **Strengths:** Strong DevOps and SRE experience with AWS and Terraform
-- **Gaps:** Missing critical skills in Python, SaaS Architecture, Production ML, LLM Frameworks, Systematic Evals, and Data Manipulation; 2 years short of required 10 years of experience
-- **Reasoning:** Mia has strong DevOps and AWS experience but lacks critical skills in Python, SaaS Architecture, and ML/LLM technologies. She is also short of the required experience, making her unsuitable for the role.
+### #3 Jane Wilson — BORDERLINE (65/100)
+- **Strengths:** Strong frontend skills with React and CSS; Experience in responsive web design; Proficient in Git and GitHub
+- **Gaps:** Lacks backend experience with Node.js and Express.js; No experience with MongoDB or MySQL; Limited exposure to debugging and problem-solving in a full stack context
+- **Reasoning:** Jane has strong frontend skills and meets several must-have requirements, but lacks backend and database experience, which are critical for a full stack role. With targeted upskilling, she could become a strong candidate.
+- **Improvement Suggestions (Borderline Guidance):** Gain hands-on experience with Node.js and Express.js for backend development; Learn MongoDB or MySQL for database management; Practice debugging and problem-solving in full stack projects
 
-### #4 Ethan Davis — BORDERLINE (50/100)
-- **Strengths:** Strong Python and AWS skills, experience with data manipulation
-- **Gaps:** Insufficient experience (7 years vs. 10+ required); Missing SaaS Architecture, Production ML, LLM Frameworks, and Systematic Evals
-- **Reasoning:** Ethan has 7 years of experience and matches some must-have skills but lacks SaaS Architecture, Production ML, LLM Frameworks, and Systematic Evals.
-- **Improvement Suggestions (Borderline Guidance):** Gain experience in SaaS architecture and production ML; Learn LLM frameworks and systematic evaluation techniques
+### #4 Marcus Lee — NO_HIRE (50/100)
+- **Strengths:** Proficient in React and JavaScript; Learning new technologies like Next.js and Docker
+- **Gaps:** Lacks backend experience with Node.js and Express.js; No experience with MongoDB or MySQL; Limited exposure to REST APIs and responsive web design; Insufficient debugging and problem-solving experience
+- **Reasoning:** Marcus has some frontend skills but lacks the backend, database, and API experience required for a full stack role. He needs significant upskilling to meet the job requirements.
+- **Improvement Suggestions (Borderline Guidance):** Gain hands-on experience with Node.js and Express.js; Learn MongoDB or MySQL for database management; Practice building REST APIs and responsive web designs; Develop debugging and problem-solving skills in full stack projects
 
-### #5 Aarav Miller — NO_HIRE (45/100)
-- **Strengths:** Strong DevOps and SRE experience with AWS and Kubernetes
-- **Gaps:** Missing critical skills in Python, SaaS Architecture, Production ML, LLM Frameworks, Systematic Evals, and Data Manipulation; 4 years short of required 10 years of experience
-- **Reasoning:** Aarav has strong DevOps and AWS experience but lacks critical skills in Python, SaaS Architecture, and ML/LLM technologies. He is also significantly short of the required experience, making him unsuitable for the role.
+### #5 David Singh — NO_HIRE (45/100)
+- **Strengths:** Extensive experience in mobile development; Proficient in Git, Flutter, and Swift
+- **Gaps:** Lacks full-stack development skills; No experience with React.js, Node.js, or database management
+- **Reasoning:** David has a strong background in mobile development but lacks the full-stack skills and technologies required for the role.
+- **Improvement Suggestions (Borderline Guidance):** Learn HTML, CSS, JavaScript, and React.js for frontend development; Gain experience with Node.js, Express.js, and MongoDB/MySQL for backend development; Work on responsive web design projects
 
-### #6 Mason Hall — NO_HIRE (45/100)
-- **Strengths:** Strong DevOps experience with AWS, Kubernetes, and Terraform
-- **Gaps:** Insufficient experience (9 years vs. 10+ required); Missing critical skills in Python, SaaS Architecture, ML, and LLM frameworks
-- **Reasoning:** Mason has 9 years of experience, close to the requirement, but lacks most must-have skills, including Python, SaaS Architecture, and ML/LLM expertise.
-- **Improvement Suggestions (Borderline Guidance):** Learn Python and SaaS architecture; Gain experience with production ML and LLM frameworks
+### #6 Logan Patel — NO_HIRE (45/100)
+- **Strengths:** Experience with mobile development and REST APIs; Proficient in Kotlin and Swift
+- **Gaps:** Lacks full-stack development skills; No experience with React.js, Node.js, or database management
+- **Reasoning:** Logan has some relevant experience with REST APIs but lacks the full-stack skills and technologies required for the role.
+- **Improvement Suggestions (Borderline Guidance):** Learn HTML, CSS, JavaScript, and React.js for frontend development; Gain experience with Node.js, Express.js, and MongoDB/MySQL for backend development; Work on responsive web design projects
 
-### #7 Noah Park — NO_HIRE (40/100)
-- **Strengths:** Strong DevOps experience with AWS, Kubernetes, and GitHub Actions
-- **Gaps:** Insufficient experience (9 years vs. 10+ required); Missing critical skills in Python, SaaS Architecture, ML, and LLM frameworks
-- **Reasoning:** Noah has 9 years of experience, close to the requirement, but lacks most must-have skills, including Python, SaaS Architecture, and ML/LLM expertise.
-- **Improvement Suggestions (Borderline Guidance):** Learn Python and SaaS architecture; Gain experience with production ML and LLM frameworks
+### #7 Rachel Wang — NO_HIRE (40/100)
+- **Strengths:** Strong experience with mobile development and Firebase; Proficient in Git and REST APIs
+- **Gaps:** Lacks full-stack development skills; No experience with React.js, Node.js, or database management
+- **Reasoning:** Rachel has significant mobile development experience but lacks the full-stack skills required for the role, particularly in frontend and backend technologies.
+- **Improvement Suggestions (Borderline Guidance):** Learn HTML, CSS, JavaScript, and React.js for frontend development; Gain experience with Node.js, Express.js, and MongoDB/MySQL for backend development; Work on responsive web design projects
 
-### #8 Samuel Sharma — NO_HIRE (35/100)
-- **Strengths:** Solid DevOps experience with AWS, Docker, and Terraform
-- **Gaps:** Insufficient experience (7 years vs. 10+ required); Missing critical skills in Python, SaaS Architecture, ML, and LLM frameworks
-- **Reasoning:** Samuel has only 7 years of experience and lacks most must-have skills, including Python, SaaS Architecture, and ML/LLM expertise.
-- **Improvement Suggestions (Borderline Guidance):** Upskill in Python, SaaS architecture, and ML/LLM frameworks; Gain hands-on experience with production ML and systematic evaluations
+### #8 Chloe Gupta — NO_HIRE (40/100)
+- **Strengths:** Extensive experience in mobile development; Proficient in Git, Flutter, and REST APIs
+- **Gaps:** Lacks full-stack development skills; No experience with React.js, Node.js, or database management
+- **Reasoning:** Chloe has a strong background in mobile development but lacks the full-stack skills and technologies required for the role.
+- **Improvement Suggestions (Borderline Guidance):** Learn HTML, CSS, JavaScript, and React.js for frontend development; Gain experience with Node.js, Express.js, and MongoDB/MySQL for backend development; Work on responsive web design projects
 
-### #9 Grace Taylor — NO_HIRE (20/100)
-- **Strengths:** Python backend development experience
-- **Gaps:** Missing critical skills in AWS, SaaS Architecture, Production ML, LLM Frameworks, Systematic Evals, and Data Manipulation; 9 years short of required 10 years of experience
-- **Reasoning:** Grace has minimal experience and lacks most required skills, making her unsuitable for the role.
+### #9 Neha Chen — NO_HIRE (35/100)
+- **Strengths:** Proficient in mobile development with Swift, Flutter, and REST APIs; Experience with version control using Git
+- **Gaps:** Lacks frontend and backend web development experience; No experience with React.js, Node.js, Express.js, or MongoDB/MySQL; Insufficient skills in responsive web design and debugging/problem-solving
+- **Reasoning:** Neha's mobile development experience does not meet the full stack web development requirements. She lacks the necessary frontend and backend web skills, making her unsuitable for this role.
+- **Improvement Suggestions (Borderline Guidance):** Learn HTML, CSS, and JavaScript for web development; Gain experience with React.js and Node.js/Express.js; Practice responsive web design and debugging in full stack projects
 
-### #10 Sophia Davis — NO_HIRE (20/100)
-- **Strengths:** Strong DevOps and SRE skills with AWS and Kubernetes
-- **Gaps:** Insufficient experience (3 years vs. 10+ required); Missing critical skills in Python, SaaS Architecture, ML, and LLM frameworks
-- **Reasoning:** Sophia has only 3 years of experience, significantly below the 10+ years required. She also lacks most must-have skills, including Python, SaaS Architecture, and ML/LLM expertise.
-- **Improvement Suggestions (Borderline Guidance):** Gain experience in Python, SaaS architecture, and ML/LLM frameworks; Build projects involving production ML and systematic evaluations
+### #10 Oliver Miller — NO_HIRE (30/100)
+- **Strengths:** Proficient in mobile development with Flutter and REST APIs
+- **Gaps:** Lacks frontend and backend web development experience; No experience with React.js, Node.js, Express.js, or MongoDB/MySQL; Insufficient skills in responsive web design and Git/GitHub
+- **Reasoning:** Oliver's mobile development experience does not align with the full stack web development requirements. He lacks the necessary frontend and backend web skills, making him unsuitable for this role.
+- **Improvement Suggestions (Borderline Guidance):** Learn HTML, CSS, and JavaScript for web development; Gain experience with React.js and Node.js/Express.js; Practice responsive web design and version control with Git/GitHub
